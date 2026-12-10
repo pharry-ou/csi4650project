@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://cqarq33eb2ux0"
+path="res://.godot/imported/gaussian_naive_2d.glsl-415031a0471a1b6fe6a4ef3726c08fbf.res"
+
+[deps]
+
+source_file="res://shaders/gaussian_naive_2d.glsl"
+dest_files=["res://.godot/imported/gaussian_naive_2d.glsl-415031a0471a1b6fe6a4ef3726c08fbf.res"]
+
+[params]
+

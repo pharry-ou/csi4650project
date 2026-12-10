@@ -1,0 +1,4 @@
+benchmarks/test_image_3840x2160.raw
+benchmarks/gpu_tiled_3840x2160_k5.raw
+benchmarks/gpu_tiled_3840x2160_k15.raw
+benchmarks/gpu_tiled_3840x2160_k31.raw

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://kb8sip0toxs0"
+path="res://.godot/imported/gaussian_sep.glsl-357d307da34532965e5279b158f5578a.res"
+
+[deps]
+
+source_file="res://shaders/gaussian_sep.glsl"
+dest_files=["res://.godot/imported/gaussian_sep.glsl-357d307da34532965e5279b158f5578a.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://of2128e5hb2q"
+path="res://.godot/imported/box_tiled_v.glsl-6cdbe55f40ae2a94f8a3e88684ff318e.res"
+
+[deps]
+
+source_file="res://shaders/box_tiled_v.glsl"
+dest_files=["res://.godot/imported/box_tiled_v.glsl-6cdbe55f40ae2a94f8a3e88684ff318e.res"]
+
+[params]
+

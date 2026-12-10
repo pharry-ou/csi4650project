@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://duembtql3xam4"
+path="res://.godot/imported/gaussian_tiled_h.glsl-71237ecce6929fbd46f7dd0144dd572d.res"
+
+[deps]
+
+source_file="res://shaders/gaussian_tiled_h.glsl"
+dest_files=["res://.godot/imported/gaussian_tiled_h.glsl-71237ecce6929fbd46f7dd0144dd572d.res"]
+
+[params]
+
